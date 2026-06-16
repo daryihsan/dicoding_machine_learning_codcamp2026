@@ -129,7 +129,7 @@ Melalui proyek ini, Anda akan belajar:
 
 ## 📧 Contact & Support
 
-Untuk pertanyaan atau feedback, silakan kontrak:
+Untuk pertanyaan atau feedback, silakan kontak:
 - **Author**: Dary Ihsan Amanullah
 - **Program**: Coding Camp Powered by DBS Foundation 2026
 
